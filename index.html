@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ifeoma Edeh, MSc Data Science. Portfolio of Data Analytics, Business Intelligence and Healthcare Analytics case studies, including interactive dashboards, ETL, modelling and governance.">
+<meta property="og:title" content="Ifeoma Edeh | Data Analytics & BI Portfolio">
+<meta property="og:description" content="Selected analytics case studies across commercial, financial and healthcare intelligence.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f7f4eb">
+<title>Ifeoma Edeh | Data Analytics & Business Intelligence</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="header">
+ <div class="shell nav-wrap">
+  <a class="brand" href="#home" aria-label="Ifeoma Edeh, home"><span class="monogram">IE<span>.</span></span><span class="brand-name">Ifeoma Edeh</span></a>
+  <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
+  <nav id="nav" aria-label="Main navigation">
+   <a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a>
+   <a href="#contact" class="nav-cta">Let's connect <span aria-hidden="true">↗</span></a>
+  </nav>
+ </div>
+</header>
+<main id="main">
+ <section class="hero shell" id="home">
+  <div class="hero-text">
+   <p class="eyebrow"><span></span> DATA ANALYTICS &amp; BUSINESS INTELLIGENCE</p>
+   <h1>Data that informs<br><em>better decisions.</em></h1>
+   <p class="hero-name">I'm Ifeoma Edeh.</p>
+   <p class="hero-copy">I combine technical analytics, frontline NHS experience and academic research to turn complex data into insights that help organisations understand performance, identify risks and make informed decisions.</p>
+   <div class="hero-actions"><a class="button primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/Ifeoma67" target="_blank" rel="noopener noreferrer">GitHub portfolio <span aria-hidden="true">↗</span></a></div>
+   <div class="hero-meta"><span>MSc Data Science</span><span>United Kingdom</span></div>
+  </div>
+  <div class="hero-visual" aria-label="Preview of two portfolio dashboards">
+   <div class="visual-outline"></div>
+   <div class="hero-dashboard first"><img src="assets/tri.webp" alt="Tri-Fleet vehicle sales Power BI dashboard" width="1158" height="649"><div class="preview-caption"><span>COMMERCIAL BI</span><strong>$10.03M in recorded sales</strong></div></div>
+   <div class="hero-dashboard second"><img src="assets/eldorado.webp" alt="Eldorado CareFlow waiting-time and patient-flow dashboard" width="1280" height="720"><div class="preview-caption"><span>HEALTHCARE INTELLIGENCE</span><strong>Patient flow &amp; service demand</strong></div></div>
+   <div class="visual-note">Actual portfolio dashboards</div>
+  </div>
+ </section>
+ <section class="credibility" aria-label="Portfolio at a glance">
+  <div class="shell proof-grid">
+   <div><strong>14</strong><span>Portfolio projects</span></div><div><strong>MSc</strong><span>Data Science</span></div><div><strong>NHS</strong><span>Frontline operational experience</span></div><div><strong>1,000+</strong><span>Undergraduates taught</span></div>
+  </div>
+ </section>
+ <section class="section shell projects" id="projects">
+  <div class="section-intro"><div><p class="section-kicker">THE PORTFOLIO</p><h2>Selected analytics work<span>.</span></h2></div><p>Explore the business question, technical approach and evidence behind each case study. Every project links to its GitHub documentation.</p></div>
+  <div class="project-toolbar">
+   <div class="filters" role="group" aria-label="Filter projects by category">
+    <button type="button" aria-pressed="true" data-filter="All">All projects</button><button type="button" aria-pressed="false" data-filter="Commercial">Commercial</button><button type="button" aria-pressed="false" data-filter="Healthcare">Healthcare</button><button type="button" aria-pressed="false" data-filter="Finance">Finance</button><button type="button" aria-pressed="false" data-filter="Data Science">Data Science</button>
+   </div>
+   <label class="search"><span aria-hidden="true">⌕</span><input id="project-search" type="search" placeholder="Search projects or skills" aria-label="Search projects or skills"></label>
+  </div>
+  <div class="results-line"><span id="result-count" aria-live="polite">Showing all 14 projects</span><span class="results-tip">Select a project to see its findings</span></div>
+  <div id="project-grid" class="project-grid">
+  <article class="project-card" data-id="tri">
+<div class="project-media"><img src="assets/tri.webp" alt="Tri-Fleet Industries project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Power BI · BI governance</p><h3>Tri-Fleet Industries</h3>
+<div class="card-metric"><strong>$10.03M</strong><span>recorded sales analysed</span></div>
+<p class="card-summary">Designed a governed sales reporting solution with territory-based security and stakeholder access.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">RLS</span><span class="tag">Power BI Service</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="tri" aria-label="View Tri-Fleet Industries project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/Tri-Fleet-Power-BI-Service-Sales-reporting" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="dreamy">
+<div class="project-media"><img src="assets/dreamy.webp" alt="Dreamy Bites project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Power BI · Data integration</p><h3>Dreamy Bites</h3>
+<div class="card-metric"><strong>54%</strong><span>gross profit from two retailers</span></div>
+<p class="card-summary">Integrated fragmented data sources to reveal profit concentration and product mix performance.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">Power Query</span><span class="tag">ETL</span><span class="tag">DAX</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="dreamy" aria-label="View Dreamy Bites project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/Dreamy-Bites-Sales-Profitability-Intelligence" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="eldorado">
+<div class="project-media"><img src="assets/eldorado.webp" alt="Eldorado CareFlow project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Power BI · Patient flow</p><h3>Eldorado CareFlow</h3>
+<div class="card-metric"><strong>55.2 min</strong><span>mean recorded doctor wait</span></div>
+<p class="card-summary">Investigated patient flow, waiting-time variation and the reliability of operational indicators.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Data quality</span><span class="tag">Healthcare analytics</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="eldorado" aria-label="View Eldorado CareFlow project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/Eldorado-CareFlow" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="cedarline">
+<div class="project-media"><img src="assets/cedarline.webp" alt="Cedarline Mental Health project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Power BI · Service intelligence</p><h3>Cedarline Mental Health</h3>
+<div class="card-metric"><strong>35,964</strong><span>simulated assessments</span></div>
+<p class="card-summary">Explored mental health service utilisation, risk indicators and longitudinal assessment patterns.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Data modelling</span><span class="tag">Information governance</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="cedarline" aria-label="View Cedarline Mental Health project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/Cedarline-Mental-Health-Analytics" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="deskify">
+<div class="project-media"><img src="assets/deskify.webp" alt="Deskify Office Supplies project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Power BI · Sales &amp; profitability</p><h3>Deskify Office Supplies</h3>
+<div class="card-metric"><strong>$14.74M</strong><span>revenue in case-study data</span></div>
+<p class="card-summary">Examined profitability by product, customer and region to separate revenue performance from actual margin contribution.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Data modelling</span><span class="tag">Customer analysis</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="deskify" aria-label="View Deskify Office Supplies project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/deskify-sales-customer-profitability-analysis" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="medcore">
+<div class="project-media"><img src="assets/medcore.webp" alt="MedCore Health Supplies project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Excel · Commercial operations</p><h3>MedCore Health Supplies</h3>
+<div class="card-metric"><strong>£1.27M</strong><span>revenue in case-study data</span></div>
+<p class="card-summary">Evaluated product profitability, customer concentration and distribution performance in a medical supplies business.</p><div class="tags"><span class="tag">Excel</span><span class="tag">PivotTables</span><span class="tag">Financial analysis</span><span class="tag">Supply chain</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="medcore" aria-label="View MedCore Health Supplies project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/MedCore-Healthcare-Analytics" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="finovia">
+<div class="project-media"><img src="assets/finovia.webp" alt="Finovia Global Finance project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Power BI · Credit risk</p><h3>Finovia Global Finance</h3>
+<div class="card-metric"><strong>4,000</strong><span>loans analysed</span></div>
+<p class="card-summary">Evaluated lending operations, repayment performance, portfolio risk and profitability.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Risk analysis</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="finovia" aria-label="View Finovia Global Finance project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/finovia-loan-portfolio-analysis" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="clarity">
+<div class="project-media"><img src="assets/clarity.webp" alt="ClarityCare Population Health project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Power BI · Public health</p><h3>ClarityCare Population Health</h3>
+<div class="card-metric"><strong>101</strong><span>countries represented</span></div>
+<p class="card-summary">Examined historical population health patterns and the risk of interpreting incomplete reporting coverage as a trend.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Public health</span><span class="tag">Data validation</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="clarity" aria-label="View ClarityCare Population Health project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/ClarityCare-Public-Health-Analytics" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="puresip">
+<div class="project-media"><img src="assets/puresip.webp" alt="PureSip Beverages project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Power BI · Folder-based reporting</p><h3>PureSip Beverages</h3>
+<div class="card-metric"><strong>$1.21M</strong><span>recorded sales</span></div>
+<p class="card-summary">Consolidated regional sales files to create a repeatable reporting workflow across retailers and beverage brands.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">Power Query</span><span class="tag">ETL</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="puresip" aria-label="View PureSip Beverages project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/Puresip-Sales-Performance-analysis" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="aurora">
+<div class="project-media"><img src="assets/aurora.webp" alt="Aurora Threads project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Power BI · Fashion retail</p><h3>Aurora Threads</h3>
+<div class="card-metric"><strong>$288K</strong><span>revenue in case study</span></div>
+<p class="card-summary">Explored customer behaviour, product demand, payment preferences and store performance across three stores.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">Sales analytics</span><span class="tag">Data visualisation</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="aurora" aria-label="View Aurora Threads project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/aurora-threads-fashion-retail-sales-analysis" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="salient">
+<div class="project-media"><img src="assets/salient.webp" alt="Salient Venture project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Excel · Turnaround analysis</p><h3>Salient Venture</h3>
+<div class="card-metric"><strong>31%</strong><span>approx. Q4 revenue rebound</span></div>
+<p class="card-summary">Assessed whether a Q4 revenue recovery translated into profitable business performance.</p><div class="tags"><span class="tag">Excel</span><span class="tag">PivotTables</span><span class="tag">Profitability analysis</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="salient" aria-label="View Salient Venture project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/salient-venture-q4-turnaround-analysis" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="wexford">
+<div class="project-media"><img src="assets/wexford.webp" alt="Wexford &amp; Rowan project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Excel · Retail performance</p><h3>Wexford &amp; Rowan</h3>
+<div class="card-metric"><strong>$263.6K</strong><span>Q3 2025 revenue</span></div>
+<p class="card-summary">Identified demand patterns to inform inventory, staffing and commercial planning.</p><div class="tags"><span class="tag">Excel</span><span class="tag">PivotTables</span><span class="tag">Demand analysis</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="wexford" aria-label="View Wexford &amp; Rowan project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/wexford-rowan-retail-performance-analysis" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="cenapat">
+<div class="project-media"><img src="assets/cenapat.webp" alt="CENAPAT project dashboard" loading="lazy" width="1280" height="720"></div><div class="card-info">
+<p class="card-type">Excel · Sales &amp; margin</p><h3>CENAPAT</h3>
+<div class="card-metric"><strong>₦22.34M</strong><span>revenue in case-study data</span></div>
+<p class="card-summary">Investigated product, customer and regional performance through revenue, cost, profit and margin.</p><div class="tags"><span class="tag">Excel</span><span class="tag">Power Query</span><span class="tag">PivotTables</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="cenapat" aria-label="View CENAPAT project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/cenapat-sales-profitability-analysis" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+<article class="project-card" data-id="black-scholes">
+<div class="project-media model"><span class="formula">C = S N(d₁) − K e<sup>−rT</sup> N(d₂)</span><small>EUROPEAN OPTION PRICING</small></div><div class="card-info">
+<p class="card-type">Python · Quantitative modelling</p><h3>Black-Scholes Option Pricing</h3>
+<div class="card-metric"><strong>Python</strong><span>pricing model implementation</span></div>
+<p class="card-summary">Implemented a European option-pricing model with sensitivity analysis, data processing and documented assumptions.</p><div class="tags"><span class="tag">Python</span><span class="tag">Statistical modelling</span><span class="tag">Sensitivity analysis</span></div>
+<div class="card-actions"><button type="button" class="details" data-open="black-scholes" aria-label="View Black-Scholes Option Pricing project details">View case study ↗</button><a class="repo-link" href="https://github.com/Ifeoma67/Black-Scholes-Option-Pricing-Model-Implementation" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></article>
+  </div>
+  <div id="empty" class="empty" hidden><h3>No matching projects</h3><p>Try a different skill, category or project name.</p><button type="button" id="reset" class="button secondary">Clear filters</button></div>
+  <div class="all-repos"><a href="https://github.com/Ifeoma67?tab=repositories" class="text-link" target="_blank" rel="noopener noreferrer">Browse all repositories on GitHub <span aria-hidden="true">↗</span></a></div>
+  <p class="project-disclosure">Portfolio metrics represent findings from the case-study datasets, not claims of implemented business outcomes. Simulated healthcare projects do not use live NHS patient data.</p>
+ </section>
+ <section class="about-section" id="about">
+  <div class="shell about-grid">
+   <div class="about-identity">
+    <p class="section-kicker">ABOUT ME</p>
+    <div class="portrait"><div class="portrait-initials" aria-hidden="true">IE</div><img src="https://avatars.githubusercontent.com/u/148669511?v=4" alt="Ifeoma Edeh's professional GitHub profile photograph" loading="lazy" width="320" height="320" onerror="this.hidden=true"></div>
+    <h2>Ifeoma Edeh</h2><p>Data Analyst · Business Intelligence<br>Healthcare Analytics</p>
+    <a href="https://www.linkedin.com/in/ifeoma-edeh/" class="text-link" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+   </div>
+   <div class="about-body">
+    <h2>Technical analysis.<br><em>Real-world context.</em></h2>
+    <p>With an MSc in Data Science from Manchester Metropolitan University and over 10 years of combined professional experience across healthcare, academic research and administration, I connect analytical methods with operational and commercial questions.</p>
+    <p>My work spans data modelling, multi-source integration, dashboard development, performance analysis and information governance. My NHS experience across acute medicine, acute mental health and specialist learning disability services gives me first-hand insight into the operational realities behind healthcare data.</p>
+    <p>As an academic, I taught over 1,000 undergraduate students and supervised more than 40 biological research projects, strengthening my ability to interpret complex information and communicate findings to diverse stakeholders.</p>
+    <div class="background-grid">
+     <div><span class="mini-label">EDUCATION</span><strong>MSc Data Science</strong><span>Manchester Metropolitan University</span></div>
+     <div><span class="mini-label">DOMAIN EXPERIENCE</span><strong>NHS &amp; academic research</strong><span>Healthcare, research and administration</span></div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="section shell skills" id="skills">
+  <div class="section-intro"><div><p class="section-kicker">TECHNICAL TOOLKIT</p><h2>Skills &amp; methods<span>.</span></h2></div><p>From data preparation and modelling to responsible reporting and decision-making.</p></div>
+  <div class="skill-grid">
+   <article><h3>Business Intelligence</h3><p>Power BI, DAX, Power Query, Power BI Service, RLS, Tableau and Excel.</p><a class="mini-link" href="#projects" data-skill="Power BI">Explore BI projects ↗</a></article>
+   <article><h3>Data preparation &amp; modelling</h3><p>SQL, ETL, data cleansing, validation, relational modelling and star schemas.</p><a class="mini-link" href="#projects" data-skill="ETL">Explore integration projects ↗</a></article>
+   <article><h3>Research &amp; statistics</h3><p>Python, SPSS, STATA, statistical analysis, surveys and research interpretation.</p><a class="mini-link" href="#projects" data-skill="Python">Explore quantitative modelling ↗</a></article>
+   <article><h3>Healthcare intelligence</h3><p>Patient flow, performance analytics, service utilisation and information governance.</p><a class="mini-link" href="#projects" data-category="Healthcare">Explore healthcare projects ↗</a></article>
+  </div>
+ </section>
+ <section class="contact-section" id="contact">
+  <div class="shell contact-grid">
+   <div><p class="section-kicker">LET'S CONNECT</p><h2>Turn insight into<br><em>informed action.</em></h2><p>Open to Data Analyst, Business Intelligence Analyst, Healthcare Data Analyst and performance analytics opportunities, as well as professional collaborations.</p></div>
+   <div class="contact-links"><a href="mailto:ifeomaedeh61@gmail.com"><span><small>EMAIL</small>ifeomaedeh61@gmail.com</span><b aria-hidden="true">↗</b></a><a href="https://www.linkedin.com/in/ifeoma-edeh/" target="_blank" rel="noopener noreferrer"><span><small>LINKEDIN</small>Ifeoma Edeh</span><b aria-hidden="true">↗</b></a><a href="https://github.com/Ifeoma67" target="_blank" rel="noopener noreferrer"><span><small>GITHUB</small>Ifeoma67</span><b aria-hidden="true">↗</b></a></div>
+  </div>
+ </section>
+</main>
+<footer><div class="shell footer-wrap"><span>© <span id="year">2026</span> Ifeoma Edeh</span><span>Data Analytics &amp; Business Intelligence</span><a href="#home">Back to top ↑</a></div></footer>
+<dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-content"><button class="dialog-close" type="button" aria-label="Close project details">×</button><p class="section-kicker" id="dialog-category"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><img id="dialog-image" alt="" hidden><div class="dialog-metric"><strong id="dialog-metric"></strong><span id="dialog-metric-label"></span></div><h3>Key finding</h3><p id="dialog-finding"></p><h3>Technical approach</h3><p id="dialog-approach"></p><h3>Data scope</h3><p id="dialog-scope"></p><div class="dialog-actions"><a class="button primary" id="dialog-link" target="_blank" rel="noopener noreferrer">View full GitHub case study ↗</a><button class="button secondary" id="dialog-back" type="button">Back to projects</button></div></div></dialog>
+<script type="application/json" id="project-data">[{"id": "tri", "title": "Tri-Fleet Industries", "category": "Commercial", "type": "Power BI · BI governance", "metric": "$10.03M", "metricLabel": "recorded sales analysed", "description": "Designed a governed sales reporting solution with territory-based security and stakeholder access.", "finding": "Classic Cars contributed 39.1% of recorded sales, raising a question about product concentration.", "approach": "Power BI Service workspace, interactive DAX reporting, territory-based Row-Level Security (RLS) and access testing.", "scope": "Case-study workbook, January 2003–May 2005. Recorded sales include cancelled orders.", "tools": ["Power BI", "DAX", "RLS", "Power BI Service"], "image": "tri.webp", "repo": "Tri-Fleet-Power-BI-Service-Sales-reporting", "featured": true}, {"id": "dreamy", "title": "Dreamy Bites", "category": "Commercial", "type": "Power BI · Data integration", "metric": "54%", "metricLabel": "gross profit from two retailers", "description": "Integrated fragmented data sources to reveal profit concentration and product mix performance.", "finding": "The two leading retail accounts generated approximately 54% of gross profit. The analysis recommends diversifying the customer base while retaining profitable accounts.", "approach": "Power Query integration of PDF, CSV and Google Sheets across 16 months, relational data modelling, DAX and interactive reporting.", "scope": "Case study, September 2019–December 2020. Estimated revenue $4.69M; gross profit $2.72M, excluding other operating expenses.", "tools": ["Power BI", "Power Query", "ETL", "DAX"], "image": "dreamy.webp", "repo": "Dreamy-Bites-Sales-Profitability-Intelligence", "featured": true}, {"id": "eldorado", "title": "Eldorado CareFlow", "category": "Healthcare", "type": "Power BI · Patient flow", "metric": "55.2 min", "metricLabel": "mean recorded doctor wait", "description": "Investigated patient flow, waiting-time variation and the reliability of operational indicators.", "finding": "Emergency accounted for 80.6% of recorded left-without-being-seen flags despite accounting for 20.9% of encounters. Positive recorded consultation duration on all flagged records warrants validation.", "approach": "Encounter-level analysis, DAX measures, time-based heatmaps, department performance comparisons and data quality checks.", "scope": "1,000 simulated encounters, five hospital departments. Scenario-specific benchmarks; no live NHS patient data.", "tools": ["Power BI", "DAX", "Data quality", "Healthcare analytics"], "image": "eldorado.webp", "repo": "Eldorado-CareFlow", "featured": true}, {"id": "cedarline", "title": "Cedarline Mental Health", "category": "Healthcare", "type": "Power BI · Service intelligence", "metric": "35,964", "metricLabel": "simulated assessments", "description": "Explored mental health service utilisation, risk indicators and longitudinal assessment patterns.", "finding": "10.04% of assessments were categorised as high risk. Jan–Sep 2026 volumes rose 9.19% against the comparable 2025 period, supporting capacity and case-mix review.", "approach": "Three-page Power BI report built on a supplied star-schema model, DAX indicators, cohort comparisons, governance and data validation.", "scope": "Simulated data involving 5,500 patients across six locations. Descriptive analysis, not a clinical deployment or treatment evaluation.", "tools": ["Power BI", "DAX", "Data modelling", "Information governance"], "image": "cedarline.webp", "repo": "Cedarline-Mental-Health-Analytics", "featured": true}, {"id": "deskify", "title": "Deskify Office Supplies", "category": "Commercial", "type": "Power BI · Sales & profitability", "metric": "$14.74M", "metricLabel": "revenue in case-study data", "description": "Examined profitability by product, customer and region to separate revenue performance from actual margin contribution.", "finding": "Annual profit declined from around $435K in 2009 to $345K in 2012 despite an overall 10.33% profit margin. Office supplies drove the largest profit contribution.", "approach": "Two-page Power BI dashboard, calendar table, structured data model, DAX measures and interactive filters.", "scope": "Retail case study, 2009–2012. Findings describe the historical dataset.", "tools": ["Power BI", "DAX", "Data modelling", "Customer analysis"], "image": "deskify.webp", "repo": "deskify-sales-customer-profitability-analysis", "featured": true}, {"id": "medcore", "title": "MedCore Health Supplies", "category": "Healthcare", "type": "Excel · Commercial operations", "metric": "£1.27M", "metricLabel": "revenue in case-study data", "description": "Evaluated product profitability, customer concentration and distribution performance in a medical supplies business.", "finding": "Contribution margin was 26.93%, and all six categories missed the scenario's 40% target. Late or failed orders represented 26.38% of orders.", "approach": "Excel lookups, derived financial metrics, PivotTables, charts, slicers and financial data validation.", "scope": "Simulated case study with 2,153 unique orders, January 2025–June 2026.", "tools": ["Excel", "PivotTables", "Financial analysis", "Supply chain"], "image": "medcore.webp", "repo": "MedCore-Healthcare-Analytics", "featured": true}, {"id": "finovia", "title": "Finovia Global Finance", "category": "Finance", "type": "Power BI · Credit risk", "metric": "4,000", "metricLabel": "loans analysed", "description": "Evaluated lending operations, repayment performance, portfolio risk and profitability.", "finding": "Repayment rate was 67.93%, below the case-study 75% target. The analysis examines how lending activity translates into portfolio quality.", "approach": "Three-page Power BI dashboard covering operations, loan outcomes and financial performance.", "scope": "Simulated digital consumer lender; 2023–2024. Portfolio findings are not realised business outcomes.", "tools": ["Power BI", "DAX", "Risk analysis"], "image": "finovia.webp", "repo": "finovia-loan-portfolio-analysis"}, {"id": "clarity", "title": "ClarityCare Population Health", "category": "Healthcare", "type": "Power BI · Public health", "metric": "101", "metricLabel": "countries represented", "description": "Examined historical population health patterns and the risk of interpreting incomplete reporting coverage as a trend.", "finding": "Country coverage fell from 89 countries in 2009 to 16 in 2016. Trend comparisons require consistent coverage and suitable population-adjusted measures.", "approach": "Exploratory Power BI reporting, DAX, decomposition analysis and independent CSV validation.", "scope": "Historical aggregate records. The original dashboard is an audit baseline with known limitations documented in the repository.", "tools": ["Power BI", "DAX", "Public health", "Data validation"], "image": "clarity.webp", "repo": "ClarityCare-Public-Health-Analytics"}, {"id": "puresip", "title": "PureSip Beverages", "category": "Commercial", "type": "Power BI · Folder-based reporting", "metric": "$1.21M", "metricLabel": "recorded sales", "description": "Consolidated regional sales files to create a repeatable reporting workflow across retailers and beverage brands.", "finding": "The leading retailer accounts for roughly one-third of recorded sales. The analysis recommends reviewing account exposure and brand margins.", "approach": "Power Query folder consolidation, standardisation, KPI measures and interactive filtering.", "scope": "Case-study dashboard. Month labels do not establish the calendar year. Scheduled refresh and gateway configuration are outside verified scope.", "tools": ["Power BI", "Power Query", "ETL"], "image": "puresip.webp", "repo": "Puresip-Sales-Performance-analysis"}, {"id": "aurora", "title": "Aurora Threads", "category": "Commercial", "type": "Power BI · Fashion retail", "metric": "$288K", "metricLabel": "revenue in case study", "description": "Explored customer behaviour, product demand, payment preferences and store performance across three stores.", "finding": "Accessories were the leading revenue category, representing approximately half of total sales.", "approach": "Interactive Power BI reporting for executive sales KPIs and customer-level exploration.", "scope": "Retail portfolio case study based on transaction-level sales data.", "tools": ["Power BI", "Sales analytics", "Data visualisation"], "image": "aurora.webp", "repo": "aurora-threads-fashion-retail-sales-analysis"}, {"id": "salient", "title": "Salient Venture", "category": "Commercial", "type": "Excel · Turnaround analysis", "metric": "31%", "metricLabel": "approx. Q4 revenue rebound", "description": "Assessed whether a Q4 revenue recovery translated into profitable business performance.", "finding": "Q4 revenue reached $114.7M versus $87.6M in the supplied Q3 brief. Q4 profit margin was 15%.", "approach": "Excel dashboard, financial KPIs, product and geographical performance analysis.", "scope": "Q4 2025 transactions; earlier revenue figures come from the provided business brief.", "tools": ["Excel", "PivotTables", "Profitability analysis"], "image": "salient.webp", "repo": "salient-venture-q4-turnaround-analysis"}, {"id": "wexford", "title": "Wexford & Rowan", "category": "Commercial", "type": "Excel · Retail performance", "metric": "$263.6K", "metricLabel": "Q3 2025 revenue", "description": "Identified demand patterns to inform inventory, staffing and commercial planning.", "finding": "September revenue increased 29.8% versus August, with demand strongest in evening periods and on Saturdays.", "approach": "Data cleaning, PivotTables, PivotCharts and an interactive executive Excel dashboard.", "scope": "Q3 2025 retail case study covering 2,000 orders.", "tools": ["Excel", "PivotTables", "Demand analysis"], "image": "wexford.webp", "repo": "wexford-rowan-retail-performance-analysis"}, {"id": "cenapat", "title": "CENAPAT", "category": "Commercial", "type": "Excel · Sales & margin", "metric": "₦22.34M", "metricLabel": "revenue in case-study data", "description": "Investigated product, customer and regional performance through revenue, cost, profit and margin.", "finding": "The highest-revenue category was not the most profitable, emphasising the need to track both sales and contribution.", "approach": "Excel, Power Query, calculated columns, PivotTables, KPI cards and interactive slicers.", "scope": "Retail portfolio case study. Revenue and profit figures represent the dataset.", "tools": ["Excel", "Power Query", "PivotTables"], "image": "cenapat.webp", "repo": "cenapat-sales-profitability-analysis"}, {"id": "black-scholes", "title": "Black-Scholes Option Pricing", "category": "Data Science", "type": "Python · Quantitative modelling", "metric": "Python", "metricLabel": "pricing model implementation", "description": "Implemented a European option-pricing model with sensitivity analysis, data processing and documented assumptions.", "finding": "The project explores sensitivity of option prices to model inputs and documents the constraints of the Black-Scholes assumptions.", "approach": "Python modelling, preprocessing, sensitivity analysis and model evaluation.", "scope": "Academic quantitative modelling project; not investment advice or a live trading system.", "tools": ["Python", "Statistical modelling", "Sensitivity analysis"], "image": null, "repo": "Black-Scholes-Option-Pricing-Model-Implementation"}]</script>
+</body>
+</html>
